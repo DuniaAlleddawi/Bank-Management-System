@@ -33,22 +33,22 @@ This project is a practical exercise in Java fundamentals: arrays, methods, cont
 ## 🖥️ Screenshots
 
 ### Main menu, admin login, and adding a user
-![Main menu and add user](docs/screenshots/01-main-menu-and-add-user.jpg)
+![Main menu and add user](01-main-menu-and-add-user.jpg)
 
 ### Showing all users
-![Show users](docs/screenshots/02-show-users.jpg)
+![Show users](02-show-users.jpg)
 
 ### Searching for a user by account number
-![Search user](docs/screenshots/03-search-user.jpg)
+![Search user](03-search-user.jpg)
 
 ### Modifying user data
-![Modify user](docs/screenshots/04-modify-user.jpg)
+![Modify user](04-modify-user.jpg)
 
 ### Error handling (account not found)
-![Delete user error](docs/screenshots/05-delete-user-error-handling.jpg)
+![Delete user error](05-delete-user-error-handling.jpg)
 
 ### Exiting the program
-![Exit](docs/screenshots/06-exit.jpg)
+![Exit](06-exit.jpg)
 
 ---
 
@@ -62,8 +62,8 @@ This project is a practical exercise in Java fundamentals: arrays, methods, cont
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/DuniaAlleddawi/Bank-Management-System.git
+cd Bank-Management-System/Bank_System
 
 # 2. Compile (the file declares the package com.mycompany.bank_system)
 javac -d out src/main/java/com/mycompany/bank_system/Bank_System.java
@@ -72,7 +72,7 @@ javac -d out src/main/java/com/mycompany/bank_system/Bank_System.java
 java -cp out com.mycompany.bank_system.Bank_System
 ```
 
-> **Note:** If your file sits directly in the project root, adjust the path in step 2 accordingly.
+> The project also includes a `pom.xml`, so it can be opened directly as a **Maven** project in NetBeans / IntelliJ.
 
 ### Run from an IDE
 Open the project in NetBeans / IntelliJ, then run the `Bank_System` class.
@@ -108,10 +108,14 @@ Enter your choice : 1
 ## 🧱 Project Structure
 
 ```
-.
-├── src/main/java/com/mycompany/bank_system/
-│   └── Bank_System.java     # Entire application (menus + business logic)
-├── docs/screenshots/        # Screenshots used in this README
+Bank-Management-System/
+├── Bank_System/
+│   ├── pom.xml
+│   └── src/main/java/com/mycompany/bank_system/
+│       └── Bank_System.java     # Entire application (menus + business logic)
+├── 01-main-menu-and-add-user.jpg
+├── 02-show-users.jpg
+├── ...                          # Screenshots used in this README
 └── README.md
 ```
 
@@ -173,5 +177,5 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-**Your Name**
-GitHub: [@your-username](https://github.com/your-username)
+**Dunia Alleddawi**
+GitHub: [@DuniaAlleddawi](https://github.com/DuniaAlleddawi)
