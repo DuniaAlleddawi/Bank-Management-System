@@ -3,6 +3,7 @@
 ![Java](https://img.shields.io/badge/Java-8%2B-orange?logo=openjdk&logoColor=white)
 ![Type](https://img.shields.io/badge/Type-Console%20App-blue)
 ![Status](https://img.shields.io/badge/Status-Educational%20Project-yellow)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A menu-driven **banking management system** written in pure Java. It lets an administrator manage customer accounts, and lets customers view their data and perform deposits and withdrawals, all from the command line, with no external libraries.
 
